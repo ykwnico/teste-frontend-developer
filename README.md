@@ -56,3 +56,24 @@ Deixar o formulário da landing page funcional, onde ao preencher as informaçõ
 ![Template da página a ser desenvolvida](https://github.com/Ellos-Design/teste-frontend-developer/blob/master/wireframe.png?raw=true)
 
 **Boa sorte! Use sua criatividade e mostre do que você é capaz.**
+
+-------------------------------------------------------------------------------------------------------------------------------------
+
+## Minha solução
+
+Desenvolvi uma landing page chamada **NEXA**, focada em conversão e experiência do usuário, com layout moderno e responsivo.
+
+### Tecnologias utilizadas
+- HTML5
+- CSS3
+- JavaScript
+
+### Funcionalidades
+- Layout responsivo (desktop e mobile)
+- FAQ interativo com JavaScript
+- Estrutura completa de landing page (Hero, Sobre, Serviços, Benefícios, CTA e Footer)
+
+### ▶️ Como executar
+Basta abrir o arquivo `index.html` em qualquer navegador.
+
+Fico à disposição para ajustes ou melhorias.

@@ -1,0 +1,399 @@
+@import url("./global.css");
+
+header {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 10px;
+    background: #F8FAFC;
+    border-bottom: 1px solid #E2E8F0;
+}
+
+.nav-header ul {
+    display: flex;
+    list-style: none;
+    gap: 70px;
+
+}
+
+.nav-header ul li a {
+    color: var(--color-secondary-black);
+    text-decoration: none;
+    font-family: var(--font-body);
+    font-size: var(--font-body-size);
+}
+
+.btn-header {
+    background-color: var(--color-secondary-bluedark);
+    color: white;
+    padding: 12px 30px;
+    border-radius: 15px 3px;
+    text-decoration: none;
+    font-family: var(--font-title);
+    font-size: var(--font-button-size);
+    font-weight: var(--font-button-weight);
+}
+
+
+main {
+    padding: 120px 0px;
+    background: linear-gradient(135deg, #020617, #2563EB);
+}
+
+.content-main {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+h1 {
+    font-size: var(--font-headline-h1-size);
+    font-family: var(--font-title);
+    max-width: 562px;
+    width: 100%;
+    color: #fff;
+}
+
+.text-main p {
+    color: #fff;
+    font-size: var(--font-body-size);
+    font-family: var(--font-body);
+    max-width: 544px;
+    width: 100%;
+    line-height: 30px;
+}
+
+.container-btn-main {
+    display: flex;
+    gap: 20px;
+    padding: 10px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    padding: 20px;
+}
+
+.forms-main {
+    background-color: white;
+    padding: 30px;
+    border-radius: 30px;
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+
+}
+
+.box-input {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.box-input label {
+    font-family: var(--font-body);
+    color: black;
+}
+
+.box-input input {
+    border: 1px solid #5C6574;
+    height: 35px;
+    width: 450px;
+    border-radius: 5px;
+}
+
+input {
+    padding: 10px;
+}
+
+#sobre {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    padding: 60px 50px;
+    background: #EFF6FF;
+}
+
+.conteudo-sobre {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    font-family: var(--font-body);
+    font-size: var(--font-headline-h4-size);
+}
+
+.container-dados {
+    display: flex;
+    gap: 30px;
+    padding: 20px;
+}
+
+.dados-sobre {
+    background-color: white;
+    border-radius: 12px;
+    padding: 15px 20px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+#servicos {
+    text-align: center;
+    padding: 40px 20px 80px 20px;
+    font-family: var(--font-body);
+    background: #1e3a5fde;
+    color: white;
+}
+
+.servicos-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    justify-content: center;
+    gap: 20px;
+    max-width: 1100px;
+    margin: 40px auto 0;
+}
+
+#beneficios {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 40px;
+    gap: 30px;
+    background-color: #EFF6FF;
+}
+
+#beneficios h2 {
+    font-family: var(--font-title);
+}
+
+
+
+.cards-beneficios {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.section-cta {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 200px;
+    gap: 30px;
+    background: linear-gradient(135deg, #020617, #2563EB);
+}
+
+.section-cta h2 {
+    font-family: var(--font-title);
+    font-size: var(--font-headline-h2-size);
+    color: white;
+}
+
+.section-faq {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.faq {
+    max-width: 800px;
+    margin: 60px auto;
+    padding: 20px;
+    font-family: var(--font-body);
+}
+
+.faq h2 {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.faq p {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.faq-item {
+    border-bottom: 1px solid #ccc;
+    padding: 15px 0;
+    cursor: pointer;
+}
+
+.faq-item span {
+    transition: 0.3s;
+}
+
+.faq-item.active span {
+    transform: rotate(45deg);
+}
+
+.faq-question {
+    display: flex;
+    justify-content: space-between;
+    font-weight: bold;
+}
+
+.faq-answer {
+    max-height: 0;
+    overflow: hidden;
+    transition: 0.3s;
+    color: #555;
+    margin-top: 10px;
+}
+
+#footer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #020617;
+    padding: 30px;
+    gap: 30px;
+}
+
+footer a {
+    font-weight: var(--font-title-weight);
+    text-decoration: none;
+}
+
+.footer-nav {
+    display: flex;
+    gap: 10px;
+}
+
+.footer-nav a {
+    font-family: var(--font-title);
+    text-decoration: none;
+    color: var(--color-secondary-gray);
+}
+
+.footer-contato {
+    color: var(--color-secondary-gray);
+    margin-bottom: 20px;
+}
+
+.footer-direitos {
+    font-size: 14px;
+    color: #64748B;
+}
+
+@media (max-width: 1024px) {
+
+    .content-main {
+        flex-direction: column;
+        gap: 40px;
+        text-align: center;
+    }
+
+    h1 {
+        width: 100%;
+    }
+
+    .text-main p {
+        width: 100%;
+    }
+
+    .forms-main {
+        width: 100%;
+        max-width: 500px;
+    }
+
+    .box-input input {
+        width: 100%;
+    }
+
+    #sobre {
+        flex-direction: column;
+        text-align: center;
+        gap: 30px;
+    }
+
+    .container-dados {
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    .servicos-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .cards-beneficios {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+@media (max-width: 768px) {
+
+    header {
+        flex-direction: row;
+        gap: 20px;
+    }
+
+    .nav-header ul {
+        gap: 20px;
+    }
+
+    .btn-header {
+        padding: 10px 20px;
+    }
+
+    .content-main {
+        padding: 0 20px;
+    }
+
+    .container-btn-main {
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .container-btn-main .btn {
+        width: 100%;
+        text-align: center;
+    }
+
+    .servicos-grid {
+        grid-template-columns: 1fr;
+        justify-items: center;
+    }
+
+    .cards-beneficios {
+        grid-template-columns: 1fr;
+    }
+
+    .section-cta {
+        padding: 80px 20px;
+        text-align: center;
+    }
+
+    .faq {
+        padding: 10px;
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    h1 {
+        font-size: 28px;
+    }
+
+    h2 {
+        font-size: 22px;
+    }
+
+    .text-main p {
+        font-size: 14px;
+    }
+
+    .box-input input {
+        height: 40px;
+    }
+
+    .dados-sobre {
+        width: 100%;
+        text-align: center;
+    }
+
+}
